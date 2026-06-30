@@ -40,7 +40,7 @@
 
         <!-- Dependency Versions -->
         <hamcrest.version>2.2</hamcrest.version>
-        <jackson.version>2.15.2</jackson.version>
+        <jackson.version>2.22.0</jackson.version>
         <junit.version>5.9.3</junit.version>
         <slf4j.version>2.0.7</slf4j.version>
 
